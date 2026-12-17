@@ -69,3 +69,7 @@ For a crossbow-style launcher, try **9000 / 5 / 40**.
 1. Open `UnrealProject/The_Enjenir.uproject` in **Unreal Engine 4.27**.
 2. Package for Windows. With chunking on, the mod ends up in `pakchunk100-WindowsNoEditor.pak`.
 3. Rename that file to `EnjenirElastic.pak` and put it in the game's `Content/Paks/LogicMods/`.
+
+## License
+
+MIT. See [LICENSE](LICENSE). This covers the mod's own files only. The Enjenir and its assets belong to their owners and are not included here.
