@@ -1,0 +1,355 @@
+Begin Object Class=/Script/UMG.VerticalBox Name="Menu_Box"
+   Begin Object Class=/Script/UMG.VerticalBoxSlot Name="Menu_Box_Slot0"
+   End Object
+   Begin Object Class=/Script/UMG.VerticalBoxSlot Name="Menu_Box_Slot1"
+   End Object
+   Begin Object Class=/Script/UMG.VerticalBoxSlot Name="Menu_Box_Slot2"
+   End Object
+   Begin Object Class=/Script/UMG.VerticalBoxSlot Name="Menu_Box_Slot3"
+   End Object
+   Begin Object Name="Menu_Box_Slot0"
+      Padding=(Bottom=2.000000)
+      Parent=VerticalBox'"Menu_Box"'
+      Content=Button'"Rope_Btn"'
+   End Object
+   Begin Object Name="Menu_Box_Slot1"
+      Padding=(Bottom=4.000000)
+      Parent=VerticalBox'"Menu_Box"'
+      Content=Button'"Elastic_Btn"'
+   End Object
+   Begin Object Name="Menu_Box_Slot2"
+      Padding=(Bottom=4.000000)
+      Parent=VerticalBox'"Menu_Box"'
+      Content=Border'"Unbreak_Box"'
+   End Object
+   Begin Object Name="Menu_Box_Slot3"
+      Parent=VerticalBox'"Menu_Box"'
+      Content=Border'"Settings_Box"'
+   End Object
+   Slots(0)=VerticalBoxSlot'"Menu_Box_Slot0"'
+   Slots(1)=VerticalBoxSlot'"Menu_Box_Slot1"'
+   Slots(2)=VerticalBoxSlot'"Menu_Box_Slot2"'
+   Slots(3)=VerticalBoxSlot'"Menu_Box_Slot3"'
+   bIsVariable=True
+   bExpandedInDesigner=True
+End Object
+Begin Object Class=/Script/UMGEditor.WidgetSlotPair Name="WidgetSlotPair_0"
+   WidgetName="Menu_Box"
+   SlotPropertyNames(0)="LayoutData"
+   SlotPropertyNames(1)="bAutoSize"
+   SlotPropertyNames(2)="ZOrder"
+   SlotPropertyValues(0)="(Offsets=(Left=0.000000,Top=0.000000,Right=0.000000,Bottom=0.000000),Anchors=(Minimum=(X=0.000000,Y=0.000000),Maximum=(X=0.000000,Y=0.000000)),Alignment=(X=0.000000,Y=1.000000))"
+   SlotPropertyValues(1)="True"
+   SlotPropertyValues(2)="100"
+End Object
+Begin Object Class=/Script/UMG.Button Name="Rope_Btn"
+   Begin Object Class=/Script/UMG.ButtonSlot Name="Rope_Btn_Slot0"
+   End Object
+   Begin Object Name="Rope_Btn_Slot0"
+      Padding=(Left=10.000000,Top=3.000000,Right=10.000000,Bottom=3.000000)
+      Parent=Button'"Rope_Btn"'
+      Content=TextBlock'"Rope_Text"'
+   End Object
+   Slots(0)=ButtonSlot'"Rope_Btn_Slot0"'
+   bIsVariable=True
+   bExpandedInDesigner=True
+End Object
+Begin Object Class=/Script/UMG.TextBlock Name="Rope_Text"
+   Text=NSLOCTEXT("EnjenirElastic", "Rope_Text", "Rope")
+   Font=(FontObject=Font'"/Engine/EngineFonts/Roboto.Roboto"',TypefaceFontName="Bold",Size=15)
+   bIsVariable=True
+End Object
+Begin Object Class=/Script/UMG.Button Name="Elastic_Btn"
+   Begin Object Class=/Script/UMG.ButtonSlot Name="Elastic_Btn_Slot0"
+   End Object
+   Begin Object Name="Elastic_Btn_Slot0"
+      Padding=(Left=10.000000,Top=3.000000,Right=10.000000,Bottom=3.000000)
+      Parent=Button'"Elastic_Btn"'
+      Content=TextBlock'"Elastic_Text"'
+   End Object
+   Slots(0)=ButtonSlot'"Elastic_Btn_Slot0"'
+   bIsVariable=True
+   bExpandedInDesigner=True
+End Object
+Begin Object Class=/Script/UMG.TextBlock Name="Elastic_Text"
+   Text=NSLOCTEXT("EnjenirElastic", "Elastic_Text", "Elastic Rope")
+   Font=(FontObject=Font'"/Engine/EngineFonts/Roboto.Roboto"',TypefaceFontName="Bold",Size=15)
+   bIsVariable=True
+End Object
+Begin Object Class=/Script/UMG.Border Name="Unbreak_Box"
+   Begin Object Class=/Script/UMG.BorderSlot Name="Unbreak_Box_Slot0"
+   End Object
+   Begin Object Name="Unbreak_Box_Slot0"
+      Padding=(Left=8.000000,Top=4.000000,Right=8.000000,Bottom=4.000000)
+      Parent=Border'"Unbreak_Box"'
+      Content=HorizontalBox'"Unbreak_Row"'
+   End Object
+   Slots(0)=BorderSlot'"Unbreak_Box_Slot0"'
+   BrushColor=(R=0.000000,G=0.000000,B=0.000000,A=0.650000)
+   bIsVariable=True
+   bExpandedInDesigner=True
+End Object
+Begin Object Class=/Script/UMG.HorizontalBox Name="Unbreak_Row"
+   Begin Object Class=/Script/UMG.HorizontalBoxSlot Name="Unbreak_Row_Slot0"
+   End Object
+   Begin Object Class=/Script/UMG.HorizontalBoxSlot Name="Unbreak_Row_Slot1"
+   End Object
+   Begin Object Name="Unbreak_Row_Slot0"
+      VerticalAlignment=VAlign_Center
+      Parent=HorizontalBox'"Unbreak_Row"'
+      Content=CheckBox'"Unbreak_Check"'
+   End Object
+   Begin Object Name="Unbreak_Row_Slot1"
+      VerticalAlignment=VAlign_Center
+      Padding=(Left=6.000000)
+      Parent=HorizontalBox'"Unbreak_Row"'
+      Content=TextBlock'"Unbreak_Text"'
+   End Object
+   Slots(0)=HorizontalBoxSlot'"Unbreak_Row_Slot0"'
+   Slots(1)=HorizontalBoxSlot'"Unbreak_Row_Slot1"'
+   bIsVariable=True
+   bExpandedInDesigner=True
+End Object
+Begin Object Class=/Script/UMG.CheckBox Name="Unbreak_Check"
+   bIsVariable=True
+End Object
+Begin Object Class=/Script/UMG.TextBlock Name="Unbreak_Text"
+   Text=NSLOCTEXT("EnjenirElastic", "Unbreak_Text", "Unbreakable")
+   Font=(FontObject=Font'"/Engine/EngineFonts/Roboto.Roboto"',TypefaceFontName="Bold",Size=12)
+   bIsVariable=True
+End Object
+Begin Object Class=/Script/UMG.Border Name="Settings_Box"
+   Begin Object Class=/Script/UMG.BorderSlot Name="Settings_Box_Slot0"
+   End Object
+   Begin Object Name="Settings_Box_Slot0"
+      Padding=(Left=8.000000,Top=6.000000,Right=8.000000,Bottom=6.000000)
+      Parent=Border'"Settings_Box"'
+      Content=VerticalBox'"Settings_Rows"'
+   End Object
+   Slots(0)=BorderSlot'"Settings_Box_Slot0"'
+   BrushColor=(R=0.000000,G=0.000000,B=0.000000,A=0.650000)
+   bIsVariable=True
+   bExpandedInDesigner=True
+End Object
+Begin Object Class=/Script/UMG.VerticalBox Name="Settings_Rows"
+   Begin Object Class=/Script/UMG.VerticalBoxSlot Name="Settings_Rows_Slot0"
+   End Object
+   Begin Object Class=/Script/UMG.VerticalBoxSlot Name="Settings_Rows_Slot1"
+   End Object
+   Begin Object Class=/Script/UMG.VerticalBoxSlot Name="Settings_Rows_Slot2"
+   End Object
+   Begin Object Class=/Script/UMG.VerticalBoxSlot Name="Settings_Rows_Slot3"
+   End Object
+   Begin Object Name="Settings_Rows_Slot0"
+      Padding=(Bottom=4.000000)
+      Parent=VerticalBox'"Settings_Rows"'
+      Content=TextBlock'"Settings_Title"'
+   End Object
+   Begin Object Name="Settings_Rows_Slot1"
+      Padding=(Bottom=2.000000)
+      Parent=VerticalBox'"Settings_Rows"'
+      Content=HorizontalBox'"Stiff_Row"'
+   End Object
+   Begin Object Name="Settings_Rows_Slot2"
+      Padding=(Bottom=2.000000)
+      Parent=VerticalBox'"Settings_Rows"'
+      Content=HorizontalBox'"Damp_Row"'
+   End Object
+   Begin Object Name="Settings_Rows_Slot3"
+      Padding=(Bottom=2.000000)
+      Parent=VerticalBox'"Settings_Rows"'
+      Content=HorizontalBox'"Stretch_Row"'
+   End Object
+   Slots(0)=VerticalBoxSlot'"Settings_Rows_Slot0"'
+   Slots(1)=VerticalBoxSlot'"Settings_Rows_Slot1"'
+   Slots(2)=VerticalBoxSlot'"Settings_Rows_Slot2"'
+   Slots(3)=VerticalBoxSlot'"Settings_Rows_Slot3"'
+   bIsVariable=True
+   bExpandedInDesigner=True
+End Object
+Begin Object Class=/Script/UMG.TextBlock Name="Settings_Title"
+   Text=NSLOCTEXT("EnjenirElastic", "Settings_Title", "Elastic settings (new ropes)")
+   Font=(FontObject=Font'"/Engine/EngineFonts/Roboto.Roboto"',TypefaceFontName="Bold",Size=12)
+   ColorAndOpacity=(SpecifiedColor=(R=1.000000,G=0.750000,B=0.000000,A=1.000000),ColorUseRule=UseColor_Specified)
+   bIsVariable=True
+End Object
+Begin Object Class=/Script/UMG.HorizontalBox Name="Stiff_Row"
+   Begin Object Class=/Script/UMG.HorizontalBoxSlot Name="Stiff_Row_Slot0"
+   End Object
+   Begin Object Class=/Script/UMG.HorizontalBoxSlot Name="Stiff_Row_Slot1"
+   End Object
+   Begin Object Class=/Script/UMG.HorizontalBoxSlot Name="Stiff_Row_Slot2"
+   End Object
+   Begin Object Name="Stiff_Row_Slot0"
+      VerticalAlignment=VAlign_Center
+      Parent=HorizontalBox'"Stiff_Row"'
+      Content=TextBlock'"Stiff_Label"'
+   End Object
+   Begin Object Name="Stiff_Row_Slot1"
+      VerticalAlignment=VAlign_Center
+      Parent=HorizontalBox'"Stiff_Row"'
+      Content=TextBlock'"Stiff_Value"'
+   End Object
+   Begin Object Name="Stiff_Row_Slot2"
+      VerticalAlignment=VAlign_Center
+      Parent=HorizontalBox'"Stiff_Row"'
+      Content=SizeBox'"Stiff_Size"'
+   End Object
+   Slots(0)=HorizontalBoxSlot'"Stiff_Row_Slot0"'
+   Slots(1)=HorizontalBoxSlot'"Stiff_Row_Slot1"'
+   Slots(2)=HorizontalBoxSlot'"Stiff_Row_Slot2"'
+   bIsVariable=True
+   bExpandedInDesigner=True
+End Object
+Begin Object Class=/Script/UMG.TextBlock Name="Stiff_Label"
+   Text=NSLOCTEXT("EnjenirElastic", "Stiff_Label", "Stiffness")
+   Font=(FontObject=Font'"/Engine/EngineFonts/Roboto.Roboto"',TypefaceFontName="Bold",Size=12)
+   MinDesiredWidth=72.000000
+   bIsVariable=True
+End Object
+Begin Object Class=/Script/UMG.TextBlock Name="Stiff_Value"
+   Text=NSLOCTEXT("EnjenirElastic", "Stiff_Value", "2000")
+   Font=(FontObject=Font'"/Engine/EngineFonts/Roboto.Roboto"',TypefaceFontName="Bold",Size=12)
+   MinDesiredWidth=44.000000
+   bIsVariable=True
+End Object
+Begin Object Class=/Script/UMG.SizeBox Name="Stiff_Size"
+   Begin Object Class=/Script/UMG.SizeBoxSlot Name="Stiff_Size_Slot0"
+   End Object
+   Begin Object Name="Stiff_Size_Slot0"
+      Parent=SizeBox'"Stiff_Size"'
+      Content=Slider'"Stiff_Slider"'
+   End Object
+   Slots(0)=SizeBoxSlot'"Stiff_Size_Slot0"'
+   WidthOverride=140.000000
+   bOverride_WidthOverride=True
+   bIsVariable=True
+   bExpandedInDesigner=True
+End Object
+Begin Object Class=/Script/UMG.Slider Name="Stiff_Slider"
+   Value=2000.000000
+   MinValue=200.000000
+   MaxValue=10000.000000
+   StepSize=100.000000
+   bIsVariable=True
+End Object
+Begin Object Class=/Script/UMG.HorizontalBox Name="Damp_Row"
+   Begin Object Class=/Script/UMG.HorizontalBoxSlot Name="Damp_Row_Slot0"
+   End Object
+   Begin Object Class=/Script/UMG.HorizontalBoxSlot Name="Damp_Row_Slot1"
+   End Object
+   Begin Object Class=/Script/UMG.HorizontalBoxSlot Name="Damp_Row_Slot2"
+   End Object
+   Begin Object Name="Damp_Row_Slot0"
+      VerticalAlignment=VAlign_Center
+      Parent=HorizontalBox'"Damp_Row"'
+      Content=TextBlock'"Damp_Label"'
+   End Object
+   Begin Object Name="Damp_Row_Slot1"
+      VerticalAlignment=VAlign_Center
+      Parent=HorizontalBox'"Damp_Row"'
+      Content=TextBlock'"Damp_Value"'
+   End Object
+   Begin Object Name="Damp_Row_Slot2"
+      VerticalAlignment=VAlign_Center
+      Parent=HorizontalBox'"Damp_Row"'
+      Content=SizeBox'"Damp_Size"'
+   End Object
+   Slots(0)=HorizontalBoxSlot'"Damp_Row_Slot0"'
+   Slots(1)=HorizontalBoxSlot'"Damp_Row_Slot1"'
+   Slots(2)=HorizontalBoxSlot'"Damp_Row_Slot2"'
+   bIsVariable=True
+   bExpandedInDesigner=True
+End Object
+Begin Object Class=/Script/UMG.TextBlock Name="Damp_Label"
+   Text=NSLOCTEXT("EnjenirElastic", "Damp_Label", "Damping")
+   Font=(FontObject=Font'"/Engine/EngineFonts/Roboto.Roboto"',TypefaceFontName="Bold",Size=12)
+   MinDesiredWidth=72.000000
+   bIsVariable=True
+End Object
+Begin Object Class=/Script/UMG.TextBlock Name="Damp_Value"
+   Text=NSLOCTEXT("EnjenirElastic", "Damp_Value", "50")
+   Font=(FontObject=Font'"/Engine/EngineFonts/Roboto.Roboto"',TypefaceFontName="Bold",Size=12)
+   MinDesiredWidth=44.000000
+   bIsVariable=True
+End Object
+Begin Object Class=/Script/UMG.SizeBox Name="Damp_Size"
+   Begin Object Class=/Script/UMG.SizeBoxSlot Name="Damp_Size_Slot0"
+   End Object
+   Begin Object Name="Damp_Size_Slot0"
+      Parent=SizeBox'"Damp_Size"'
+      Content=Slider'"Damp_Slider"'
+   End Object
+   Slots(0)=SizeBoxSlot'"Damp_Size_Slot0"'
+   WidthOverride=140.000000
+   bOverride_WidthOverride=True
+   bIsVariable=True
+   bExpandedInDesigner=True
+End Object
+Begin Object Class=/Script/UMG.Slider Name="Damp_Slider"
+   Value=50.000000
+   MinValue=0.000000
+   MaxValue=500.000000
+   StepSize=5.000000
+   bIsVariable=True
+End Object
+Begin Object Class=/Script/UMG.HorizontalBox Name="Stretch_Row"
+   Begin Object Class=/Script/UMG.HorizontalBoxSlot Name="Stretch_Row_Slot0"
+   End Object
+   Begin Object Class=/Script/UMG.HorizontalBoxSlot Name="Stretch_Row_Slot1"
+   End Object
+   Begin Object Class=/Script/UMG.HorizontalBoxSlot Name="Stretch_Row_Slot2"
+   End Object
+   Begin Object Name="Stretch_Row_Slot0"
+      VerticalAlignment=VAlign_Center
+      Parent=HorizontalBox'"Stretch_Row"'
+      Content=TextBlock'"Stretch_Label"'
+   End Object
+   Begin Object Name="Stretch_Row_Slot1"
+      VerticalAlignment=VAlign_Center
+      Parent=HorizontalBox'"Stretch_Row"'
+      Content=TextBlock'"Stretch_Value"'
+   End Object
+   Begin Object Name="Stretch_Row_Slot2"
+      VerticalAlignment=VAlign_Center
+      Parent=HorizontalBox'"Stretch_Row"'
+      Content=SizeBox'"Stretch_Size"'
+   End Object
+   Slots(0)=HorizontalBoxSlot'"Stretch_Row_Slot0"'
+   Slots(1)=HorizontalBoxSlot'"Stretch_Row_Slot1"'
+   Slots(2)=HorizontalBoxSlot'"Stretch_Row_Slot2"'
+   bIsVariable=True
+   bExpandedInDesigner=True
+End Object
+Begin Object Class=/Script/UMG.TextBlock Name="Stretch_Label"
+   Text=NSLOCTEXT("EnjenirElastic", "Stretch_Label", "Stretch")
+   Font=(FontObject=Font'"/Engine/EngineFonts/Roboto.Roboto"',TypefaceFontName="Bold",Size=12)
+   MinDesiredWidth=72.000000
+   bIsVariable=True
+End Object
+Begin Object Class=/Script/UMG.TextBlock Name="Stretch_Value"
+   Text=NSLOCTEXT("EnjenirElastic", "Stretch_Value", "20")
+   Font=(FontObject=Font'"/Engine/EngineFonts/Roboto.Roboto"',TypefaceFontName="Bold",Size=12)
+   MinDesiredWidth=44.000000
+   bIsVariable=True
+End Object
+Begin Object Class=/Script/UMG.SizeBox Name="Stretch_Size"
+   Begin Object Class=/Script/UMG.SizeBoxSlot Name="Stretch_Size_Slot0"
+   End Object
+   Begin Object Name="Stretch_Size_Slot0"
+      Parent=SizeBox'"Stretch_Size"'
+      Content=Slider'"Stretch_Slider"'
+   End Object
+   Slots(0)=SizeBoxSlot'"Stretch_Size_Slot0"'
+   WidthOverride=140.000000
+   bOverride_WidthOverride=True
+   bIsVariable=True
+   bExpandedInDesigner=True
+End Object
+Begin Object Class=/Script/UMG.Slider Name="Stretch_Slider"
+   Value=20.000000
+   MinValue=5.000000
+   MaxValue=100.000000
+   StepSize=1.000000
+   bIsVariable=True
+End Object

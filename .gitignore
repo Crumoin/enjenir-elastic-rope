@@ -1,0 +1,21 @@
+# Unreal Engine generated folders
+UnrealProject/Binaries/
+UnrealProject/Build/
+UnrealProject/DerivedDataCache/
+UnrealProject/Intermediate/
+UnrealProject/Saved/
+UnrealProject/Script/
+*.sln
+*.VC.db
+*.opensdf
+*.sdf
+*.suo
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini

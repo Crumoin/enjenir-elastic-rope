@@ -1,0 +1,6 @@
+# Unreal assets and the built mod are binary
+*.uasset binary
+*.umap binary
+*.pak binary
+# Keep Windows line endings in Unreal text exports
+*.t3d text eol=crlf
